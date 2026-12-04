@@ -5,7 +5,7 @@
     <link>https://www.quotidiano.net/podcast/ricominciamo</link>
     <description>Feed personale non ufficiale del podcast Ricominciamo di Mattia Feltri, pubblicato da QN.</description>
     <language>it-IT</language>
-    <lastBuildDate>Thu, 03 Dec 2026 07:00:58 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:00:59 +0000</lastBuildDate>
     <itunes:author>Mattia Feltri</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://www.quotidiano.net/image-service/view/acePublic/alias/contentid/YzQ3MGQyMDYtYzQyOC00/2/ricominciamo.webp" />
@@ -14,6 +14,17 @@
       <title>Ricominciamo - Mattia Feltri</title>
       <link>https://www.quotidiano.net/podcast/ricominciamo</link>
     </image>
+    <item>
+      <title>L'illegalità e l'indegnità</title>
+      <description>Non solo Nordio. Le colpe della sinistra sulla situazione delle carceri</description>
+      <link>https://www.quotidiano.net/podcast/ricominciamo/lillegalita-e-lindegnita-achwbhul</link>
+      <guid isPermaLink="true">https://www.quotidiano.net/podcast/ricominciamo/lillegalita-e-lindegnita-achwbhul</guid>
+      <pubDate>Fri, 04 Dec 2026 05:50:00 +0000</pubDate>
+      <itunes:author>Mattia Feltri</itunes:author>
+      <itunes:duration>140</itunes:duration>
+      <itunes:image href="https://www.quotidiano.net/image-service/view/acePublic/alias/contentid/MDg3YTM1MTktMDRhYS00/0/image.webp" />
+      <enclosure url="https://traffic.megaphone.fm/MNTHA7516543895.mp3?source=player" type="audio/mpeg" length="2965352" />
+    </item>
     <item>
       <title>Puri ed entusiasti</title>
       <description>Oddio è tornato Grillo e di nuovo con le sue idee creative (in realtà stravecchie)</description>
