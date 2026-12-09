@@ -5,7 +5,7 @@
     <link>https://www.quotidiano.net/podcast/ricominciamo</link>
     <description>Feed personale non ufficiale del podcast Ricominciamo di Mattia Feltri, pubblicato da QN.</description>
     <language>it-IT</language>
-    <lastBuildDate>Tue, 08 Dec 2026 07:01:13 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 07:00:57 +0000</lastBuildDate>
     <itunes:author>Mattia Feltri</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://www.quotidiano.net/image-service/view/acePublic/alias/contentid/YzQ3MGQyMDYtYzQyOC00/2/ricominciamo.webp" />
@@ -14,6 +14,17 @@
       <title>Ricominciamo - Mattia Feltri</title>
       <link>https://www.quotidiano.net/podcast/ricominciamo</link>
     </image>
+    <item>
+      <title>L'onda minchiona</title>
+      <description>Ritratto di sovranisti al ristorante coi camerieri immigrati</description>
+      <link>https://www.quotidiano.net/podcast/ricominciamo/londa-minchiona-iujd18d0</link>
+      <guid isPermaLink="true">https://www.quotidiano.net/podcast/ricominciamo/londa-minchiona-iujd18d0</guid>
+      <pubDate>Wed, 09 Dec 2026 05:50:00 +0000</pubDate>
+      <itunes:author>Mattia Feltri</itunes:author>
+      <itunes:duration>125</itunes:duration>
+      <itunes:image href="https://www.quotidiano.net/image-service/view/acePublic/alias/contentid/NWUwMGVlYTUtMGE1OS00/0/image.webp" />
+      <enclosure url="https://traffic.megaphone.fm/MNTHA8312573013.mp3?source=player" type="audio/mpeg" length="2667510" />
+    </item>
     <item>
       <title>Ognuno epura qualcuno</title>
       <description>Eshkol Nevo e la moda di far fuori l'arte e l'artista</description>
