@@ -5,7 +5,7 @@
     <link>https://www.quotidiano.net/podcast/ricominciamo</link>
     <description>Feed personale non ufficiale del podcast Ricominciamo di Mattia Feltri, pubblicato da QN.</description>
     <language>it-IT</language>
-    <lastBuildDate>Wed, 09 Dec 2026 07:00:57 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 07:00:59 +0000</lastBuildDate>
     <itunes:author>Mattia Feltri</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://www.quotidiano.net/image-service/view/acePublic/alias/contentid/YzQ3MGQyMDYtYzQyOC00/2/ricominciamo.webp" />
@@ -14,6 +14,17 @@
       <title>Ricominciamo - Mattia Feltri</title>
       <link>https://www.quotidiano.net/podcast/ricominciamo</link>
     </image>
+    <item>
+      <title>La piazza del mondo</title>
+      <description>Che cosa significa proibire i social ai ragazzi</description>
+      <link>https://www.quotidiano.net/podcast/ricominciamo/la-piazza-del-mondo-hfl7fa85</link>
+      <guid isPermaLink="true">https://www.quotidiano.net/podcast/ricominciamo/la-piazza-del-mondo-hfl7fa85</guid>
+      <pubDate>Thu, 10 Dec 2026 05:50:00 +0000</pubDate>
+      <itunes:author>Mattia Feltri</itunes:author>
+      <itunes:duration>124</itunes:duration>
+      <itunes:image href="https://www.quotidiano.net/image-service/view/acePublic/alias/contentid/YjI4M2I2YjAtYWFlNS00/0/image.webp" />
+      <enclosure url="https://traffic.megaphone.fm/MNTHA9762250292.mp3?source=player" type="audio/mpeg" length="2656519" />
+    </item>
     <item>
       <title>L'onda minchiona</title>
       <description>Ritratto di sovranisti al ristorante coi camerieri immigrati</description>
