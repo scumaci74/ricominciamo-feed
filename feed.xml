@@ -5,7 +5,7 @@
     <link>https://www.quotidiano.net/podcast/ricominciamo</link>
     <description>Feed personale non ufficiale del podcast Ricominciamo di Mattia Feltri, pubblicato da QN.</description>
     <language>it-IT</language>
-    <lastBuildDate>Tue, 15 Dec 2026 07:01:09 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:01:05 +0000</lastBuildDate>
     <itunes:author>Mattia Feltri</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://www.quotidiano.net/image-service/view/acePublic/alias/contentid/YzQ3MGQyMDYtYzQyOC00/2/ricominciamo.webp" />
@@ -14,6 +14,17 @@
       <title>Ricominciamo - Mattia Feltri</title>
       <link>https://www.quotidiano.net/podcast/ricominciamo</link>
     </image>
+    <item>
+      <title>Giorni, settimane o mesi</title>
+      <description>A proposito del giudice che scriveva le sentenze con l'intelligenza artificiale</description>
+      <link>https://www.quotidiano.net/podcast/ricominciamo/giorni-settimane-o-mesi-sd7vlcdn</link>
+      <guid isPermaLink="true">https://www.quotidiano.net/podcast/ricominciamo/giorni-settimane-o-mesi-sd7vlcdn</guid>
+      <pubDate>Wed, 16 Dec 2026 05:50:10 +0000</pubDate>
+      <itunes:author>Mattia Feltri</itunes:author>
+      <itunes:duration>135</itunes:duration>
+      <itunes:image href="https://www.quotidiano.net/image-service/view/acePublic/alias/contentid/OTRjYzA1YmEtMzlkYi00/0/image.webp" />
+      <enclosure url="https://traffic.megaphone.fm/MNTHA5638324500.mp3?source=player" type="audio/mpeg" length="2878642" />
+    </item>
     <item>
       <title>Dividersi prima oppure dopo?</title>
       <description>La storia ha emesso il suo giudizio sulla sinistra italiana</description>
