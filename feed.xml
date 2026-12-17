@@ -5,7 +5,7 @@
     <link>https://www.quotidiano.net/podcast/ricominciamo</link>
     <description>Feed personale non ufficiale del podcast Ricominciamo di Mattia Feltri, pubblicato da QN.</description>
     <language>it-IT</language>
-    <lastBuildDate>Wed, 16 Dec 2026 07:01:05 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:01:02 +0000</lastBuildDate>
     <itunes:author>Mattia Feltri</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://www.quotidiano.net/image-service/view/acePublic/alias/contentid/YzQ3MGQyMDYtYzQyOC00/2/ricominciamo.webp" />
@@ -14,6 +14,17 @@
       <title>Ricominciamo - Mattia Feltri</title>
       <link>https://www.quotidiano.net/podcast/ricominciamo</link>
     </image>
+    <item>
+      <title>Assassini e assassinati</title>
+      <description>In Italia uno dei rischi più grandi è essere immigrati</description>
+      <link>https://www.quotidiano.net/podcast/ricominciamo/assassini-e-assassinati-bcc19a8z</link>
+      <guid isPermaLink="true">https://www.quotidiano.net/podcast/ricominciamo/assassini-e-assassinati-bcc19a8z</guid>
+      <pubDate>Thu, 17 Dec 2026 05:50:00 +0000</pubDate>
+      <itunes:author>Mattia Feltri</itunes:author>
+      <itunes:duration>152</itunes:duration>
+      <itunes:image href="https://www.quotidiano.net/image-service/view/acePublic/alias/contentid/OGUzMTU4OWEtYjcyYy00/0/image.webp" />
+      <enclosure url="https://traffic.megaphone.fm/MNTHA5749976265.mp3?source=player" type="audio/mpeg" length="3221835" />
+    </item>
     <item>
       <title>Giorni, settimane o mesi</title>
       <description>A proposito del giudice che scriveva le sentenze con l'intelligenza artificiale</description>
