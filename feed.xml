@@ -5,7 +5,7 @@
     <link>https://www.quotidiano.net/podcast/ricominciamo</link>
     <description>Feed personale non ufficiale del podcast Ricominciamo di Mattia Feltri, pubblicato da QN.</description>
     <language>it-IT</language>
-    <lastBuildDate>Thu, 17 Dec 2026 07:01:02 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:01:20 +0000</lastBuildDate>
     <itunes:author>Mattia Feltri</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://www.quotidiano.net/image-service/view/acePublic/alias/contentid/YzQ3MGQyMDYtYzQyOC00/2/ricominciamo.webp" />
@@ -14,6 +14,17 @@
       <title>Ricominciamo - Mattia Feltri</title>
       <link>https://www.quotidiano.net/podcast/ricominciamo</link>
     </image>
+    <item>
+      <title>Le verità à la carte</title>
+      <description>Chi ha ucciso Borsellino? Ognuno può scegliere la soluzione che preferisce</description>
+      <link>https://www.quotidiano.net/podcast/ricominciamo/le-verita-a-la-carte-ryw27xd1</link>
+      <guid isPermaLink="true">https://www.quotidiano.net/podcast/ricominciamo/le-verita-a-la-carte-ryw27xd1</guid>
+      <pubDate>Fri, 18 Dec 2026 05:50:00 +0000</pubDate>
+      <itunes:author>Mattia Feltri</itunes:author>
+      <itunes:duration>126</itunes:duration>
+      <itunes:image href="https://www.quotidiano.net/image-service/view/acePublic/alias/contentid/MjFmYjg3YmUtZjY3Ny00/0/image.webp" />
+      <enclosure url="https://traffic.megaphone.fm/MNTHA3077582621.mp3?source=player" type="audio/mpeg" length="2694714" />
+    </item>
     <item>
       <title>Assassini e assassinati</title>
       <description>In Italia uno dei rischi più grandi è essere immigrati</description>
